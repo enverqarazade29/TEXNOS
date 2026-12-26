@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "TEXFOOD Kuryer",
+    "slug": "texfood-courier",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Çatdırılma zamanı GPS serverə göndərilir."
+        }
+      ]
+    ],
+    "ios": {
+      "bundleIdentifier": "az.texfood.courier",
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": ["waze", "comgooglemaps"]
+      }
+    },
+    "android": {
+      "package": "az.texfood.courier",
+      "adaptiveIcon": {
+        "backgroundColor": "#F97316",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    }
+  }
+}

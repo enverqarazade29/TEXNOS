@@ -1,0 +1,11 @@
+uploads/
+node_modules/
+dist/
+.env
+cloudflare/.tunnel-url
+cloudflare/tunnel-log.txt
+cloudflare/tunnel-out.txt
+tools/cloudflared/cloudflared.exe
+.expo/
+*.jks
+*.p8

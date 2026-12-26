@@ -1,0 +1,8 @@
+# Worker: https://texnofood.enverqarazade29.workers.dev
+name = "texnofood"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+account_id = "14b30070f8d9a8852788875f725fa21c"
+
+# Həqiqi ünvan secret-dir (tunnel dəyişəndə yeniləyin):
+#   npx wrangler secret put API_ORIGIN

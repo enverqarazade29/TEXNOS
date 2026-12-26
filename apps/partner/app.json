@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "TEXFOOD Mağaza",
+    "slug": "texfood-partner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "az.texfood.partner",
+      "adaptiveIcon": {
+        "backgroundColor": "#009DE0",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    }
+  }
+}
