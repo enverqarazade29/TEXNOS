@@ -7,5 +7,7 @@ cloudflare/tunnel-log.txt
 cloudflare/tunnel-out.txt
 tools/cloudflared/cloudflared.exe
 .expo/
+apps/mobile/android/
+apps/mobile/ios/
 *.jks
 *.p8
