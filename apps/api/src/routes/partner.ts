@@ -207,7 +207,10 @@ export const partnerRoutes: FastifyPluginAsync = async (app) => {
           "Sifariş qəbul edildi",
           `${restaurant.name} — ~${prep} dəqiqə`,
         );
-        return orderTrackingDto({ ...updated, restaurant: { name: restaurant.name } });
+        return orderTrackingDto({
+          ...updated,
+          restaurant: { name: restaurant.name, lat: restaurant.lat, lng: restaurant.lng },
+        });
       }
 
       if (body.action === "reject") {
@@ -229,7 +232,10 @@ export const partnerRoutes: FastifyPluginAsync = async (app) => {
           entityId: orderId,
         });
         await notifyUser(order.customerId, "Sifariş rədd edildi", body.reason);
-        return orderTrackingDto({ ...updated, restaurant: { name: restaurant.name } });
+        return orderTrackingDto({
+          ...updated,
+          restaurant: { name: restaurant.name, lat: restaurant.lat, lng: restaurant.lng },
+        });
       }
 
       if (!canPartnerSet(order.status, body.status)) {
@@ -240,7 +246,10 @@ export const partnerRoutes: FastifyPluginAsync = async (app) => {
         await notifyUser(order.customerId, "Sifariş hazırdır", "Kuryer yola düşəcək");
         await assignCourierOffer(orderId);
       }
-      return orderTrackingDto({ ...updated, restaurant: { name: restaurant.name } });
+      return orderTrackingDto({
+        ...updated,
+        restaurant: { name: restaurant.name, lat: restaurant.lat, lng: restaurant.lng },
+      });
     } catch {
       return reply.code(400).send({ error: "Əməliyyat alınmadı" });
     }
