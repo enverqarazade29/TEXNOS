@@ -23,6 +23,7 @@
       "usesAppleSignIn": true
     },
     "android": {
+      "package": "az.texfood.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
